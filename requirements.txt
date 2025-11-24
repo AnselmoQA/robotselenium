@@ -1,0 +1,5 @@
+robotframework
+robotframework-seleniumlibrary
+robotframework-browser
+selenium
+webdriver-manager
