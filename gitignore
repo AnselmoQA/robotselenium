@@ -1,0 +1,27 @@
+# Arquivos de logs e relatórios do Robot Framework
+log.html
+report.html
+output.xml
+*.png
+*.jpg
+
+# Diretórios gerados automaticamente
+/.venv/
+/env/
+/__pycache__/
+/results/
+/logs/
+/driver/
+
+# Arquivos do VSCode
+.vscode/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Dependências Python
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
